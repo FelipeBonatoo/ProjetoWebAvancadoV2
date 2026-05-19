@@ -15,3 +15,5 @@ public interface IJogadorRepository
     Task<bool> TimeExistsAsync(int timeId);                   // Verificar se o Time existe
     Task<int> ContarJogadoresPorTimeAsync(int timeId);
 }
+
+
